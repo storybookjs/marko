@@ -61,6 +61,12 @@ describe("controllable-inputs", () => {
 
         await storyTextbox.fill("updated from input");
         await expect(controlValue).toHaveValue("updated from input");
+
+        await frame.getByRole("button", { name: "ON", exact: true }).click();
+        await expect(
+          frame.getByRole("button", { name: "OFF", exact: true }),
+        ).toBeVisible();
+        await expect(storyTextbox).toHaveValue("updated from input");
       });
     });
   });

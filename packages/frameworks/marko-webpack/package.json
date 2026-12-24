@@ -36,8 +36,11 @@
     "!**/*.tsbuildinfo"
   ],
   "dependencies": {
-    "@marko/compiler": "^5",
-    "@marko/webpack": "^10",
+    "@marko/compiler": "^5.46.0",
+    "@marko/webpack": "^11.0.0",
     "@storybook/builder-webpack5": "^10.0.5"
+  },
+  "peerDependencies": {
+    "marko": "^5.44.0 || ^6.6.0"
   }
 }

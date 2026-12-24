@@ -5,13 +5,13 @@
     "storybook": "storybook dev -p ${PORT:-3000} --no-version-updates --disable-telemetry --no-open"
   },
   "devDependencies": {
-    "@marko/compiler": "^5.39.62",
-    "@marko/vite": "^6.0.0",
+    "@marko/compiler": "^5.46.0",
+    "@marko/vite": "^6.2.0 || ^7.0.0",
     "@storybook/addon-links": "^10.3.0",
     "@storybook/marko": "*",
     "@storybook/marko-vite": "*",
-    "marko": "^5.38.33",
+    "marko": "^5.44.0",
     "storybook": "^10.3.0",
-    "vite": "^8.0.0"
+    "vite": "^8.4.5"
   }
 }

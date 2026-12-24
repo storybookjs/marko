@@ -36,8 +36,11 @@
     "!**/*.tsbuildinfo"
   ],
   "dependencies": {
-    "@marko/compiler": "^5",
-    "@marko/vite": "^6",
+    "@marko/compiler": "^5.46.0",
+    "@marko/vite": "^6.2.0 || ^7.0.0",
     "@storybook/builder-vite": "^10.3.0"
+  },
+  "peerDependencies": {
+    "marko": "^5.44.0 || ^6.6.0"
   }
 }

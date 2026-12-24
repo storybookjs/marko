@@ -41,6 +41,9 @@ export const viteFinal: StorybookConfig["viteFinal"] = async (
       // Ensure @marko/vite included unless already added.
       (await hasVitePlugins(viteConfig.plugins || [], ["marko-vite:pre"]))
         ? []
-        : [(await import("@marko/vite")).default({ linked: false })],
+        : [
+            // Only `@marko/vite` 6 has the `linked` option.
+            (await import("@marko/vite")).default({ linked: false } as object),
+          ],
   });
 };

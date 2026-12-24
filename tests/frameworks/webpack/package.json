@@ -8,12 +8,12 @@
     "@babel/preset-typescript": "^7.28.5"
   },
   "devDependencies": {
-    "@marko/compiler": "^5.39.62",
-    "@marko/webpack": "^10.0.1",
+    "@marko/compiler": "^5.46.0",
+    "@marko/webpack": "^11.0.0",
     "@storybook/addon-webpack5-compiler-babel": "^4.0.0",
     "@storybook/marko": "*",
     "@storybook/marko-webpack": "*",
-    "marko": "^5.38.33",
+    "marko": "^5.44.0",
     "storybook": "^10.3.0",
     "webpack": "^5.105.4"
   }

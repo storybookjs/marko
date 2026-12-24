@@ -1,11 +1,12 @@
-export interface Input extends Omit<Marko.HTML.Input, "type"> {
+export interface Input extends Pick<Marko.HTML.Input, "value" | "valueChange"> {
   pressed: boolean;
   pressedChange(p: boolean): void;
   color: string;
   colorChange(t: string): void;
 }
 
-<input ...input type="text">
+<const/attrs={ value: input.value, valueChange: input.valueChange }>
+<input ...attrs type="text">
 
 <let/pressed:=input.pressed>
 <button onClick() { pressed = !pressed }>
